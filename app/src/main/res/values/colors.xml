@@ -2,4 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="text_color">#FFFFFF</color>"
+    <color name="bg_add_button_color">#F0F757</color>
+    <color name="selected_icon_color">#F0F757</color>
+    <color name="unselected_icon_color">#FFFFFF</color>
+    <color name="selected_text_color">#F0F757</color>"
+    <color name="bg_app_bar_color">#34344A</color>
 </resources>
